@@ -1,0 +1,5 @@
+# Keep LF line endings everywhere. CRLF breaks shell scripts and Makefiles in WSL.
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.bit binary

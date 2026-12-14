@@ -1,0 +1,15 @@
+build/
+obj_dir/
+sim_build/
+*.o
+*.elf
+*.bin
+*.hex
+*.vcd
+*.fst
+*.vvp
+*.log
+__pycache__/
+.vscode/
+.DS_Store
+Thumbs.db
